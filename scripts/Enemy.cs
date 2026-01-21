@@ -5,7 +5,7 @@ using MyGame.scripts;
 public partial class Enemy : Area2D, IHasScore, IPlayer
 {
     [Export] private Area2D ball;
-    [Export] private float difficulty = 0.3f;
+    [Export] private float difficulty = 0.4f;
 	private static readonly Vector2 StartingPoint = new() { X = 1200, Y = 360 };
 
     public int Score { get; set; }

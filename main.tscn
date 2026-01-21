@@ -67,7 +67,6 @@ stream = ExtResource("5_5vw27")
 position = Vector2(1200, 361)
 script = ExtResource("8_ycdy4")
 ball = NodePath("../Ball")
-difficulty = 0.2
 ScoreDisplay = NodePath("../Enemy Score")
 metadata/_edit_group_ = true
 
@@ -152,4 +151,4 @@ autoplay = true
 [connection signal="area_entered" from="Top Wall" to="Top Wall" method="OnAreaEntered"]
 [connection signal="area_entered" from="Bottom Wall" to="Bottom Wall" method="OnAreaEntered"]
 [connection signal="area_entered" from="Left Wall" to="Left Wall" method="OnAreaEntered"]
-[connection signal="area_entered" from="Right Wall" to="Bottom Wall" method="OnAreaEntered"]
+[connection signal="area_entered" from="Right Wall" to="Right Wall" method="OnAreaEntered"]
