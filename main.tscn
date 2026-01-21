@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=3 uid="uid://dv2e5k2mkjyvd"]
+[gd_scene load_steps=18 format=3 uid="uid://dv2e5k2mkjyvd"]
 
 [ext_resource type="Texture2D" uid="uid://fdbclarj7sbt" path="res://assets/Court.png" id="1"]
 [ext_resource type="Texture2D" uid="uid://bgkuio3w8qw1d" path="res://assets/Ball.png" id="2"]
@@ -12,6 +12,7 @@
 [ext_resource type="Script" uid="uid://cuibvsmgq33ur" path="res://scripts/Rail.cs" id="8_kek77"]
 [ext_resource type="Script" uid="uid://dxfn1o75alp6v" path="res://scripts/Enemy.cs" id="8_ycdy4"]
 [ext_resource type="Script" uid="uid://cdhdchrum22i5" path="res://scripts/Wall.cs" id="9_4c57u"]
+[ext_resource type="Script" uid="uid://h315lyfvotjf" path="res://scripts/PauseScreen.cs" id="12_ycdy4"]
 
 [sub_resource type="RectangleShape2D" id="1"]
 
@@ -25,6 +26,7 @@ size = Vector2(1280, 50)
 size = Vector2(50, 720)
 
 [node name="Pong" type="Node2D"]
+process_mode = 3
 
 [node name="Camera2D" type="Camera2D" parent="."]
 anchor_mode = 0
@@ -67,6 +69,7 @@ stream = ExtResource("5_5vw27")
 position = Vector2(1200, 361)
 script = ExtResource("8_ycdy4")
 ball = NodePath("../Ball")
+difficulty = 0.1
 ScoreDisplay = NodePath("../Enemy Score")
 metadata/_edit_group_ = true
 
@@ -140,6 +143,7 @@ theme_override_font_sizes/normal_font_size = 200
 bbcode_enabled = true
 text = "[center][rainbow][wave amp=50 freq=3]PAUSED[/wave][/rainbow][/center]
 "
+script = ExtResource("12_ycdy4")
 metadata/_edit_use_anchors_ = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
